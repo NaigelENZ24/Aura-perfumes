@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AURA — Perfumes</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ========== HEADER / NAV ========== -->
+  <header class="header" id="header">
+    <div class="header__top">
+      <span class="header__announcement">Envío gratis en pedidos mayores a $60 · Primavera 2026</span>
+    </div>
+
+    <nav class="nav container">
+      <!-- Logo -->
+      <a href="#" class="nav__logo">AURA</a>
+
+      <!-- Nav links -->
+      <ul class="nav__menu" id="nav-menu">
+        <li class="nav__item nav__item--dropdown">
+          <a href="#" class="nav__link">Perfumes <span class="nav__arrow">&#8964;</span></a>
+          <ul class="dropdown">
+            <li><a href="#" class="dropdown__link">Para Ella</a></li>
+            <li><a href="#" class="dropdown__link">Para Él</a></li>
+            <li><a href="#" class="dropdown__link">Unisex</a></li>
+            <li><a href="#" class="dropdown__link">Nuevos Lanzamientos</a></li>
+          </ul>
+        </li>
+        <li class="nav__item nav__item--dropdown">
+          <a href="#" class="nav__link">Aromas para el Hogar <span class="nav__arrow">&#8964;</span></a>
+          <ul class="dropdown">
+            <li><a href="#" class="dropdown__link">Velas</a></li>
+            <li><a href="#" class="dropdown__link">Difusores</a></li>
+            <li><a href="#" class="dropdown__link">Body Mist</a></li>
+          </ul>
+        </li>
+        <li class="nav__item">
+          <a href="#" class="nav__link nav__link--highlight">✦ Buscador IA</a>
+        </li>
+      </ul>
+
+      <!-- Nav actions -->
+      <div class="nav__actions">
+        <div class="nav__search-wrapper">
+          <input type="search" class="nav__search" placeholder="Buscar perfume..." id="search-input" />
+          <button class="nav__search-btn" aria-label="Buscar">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+          </button>
+        </div>
+        <a href="#" class="nav__icon-btn" aria-label="Mi cuenta">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+        </a>
+        <a href="#" class="nav__icon-btn nav__cart-btn" aria-label="Carrito" id="cart-btn">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+          <span class="nav__cart-count" id="cart-count">0</span>
+        </a>
+        <button class="nav__burger" id="nav-burger" aria-label="Menú">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ========== HERO / BANNER PRINCIPAL ========== -->
+    <section class="hero">
+      <div class="hero__slides" id="hero-slides">
+
+        <!-- Slide 1 -->
+        <article class="hero__slide hero__slide--active" data-index="0">
+          <div class="hero__bg hero__bg--1"></div>
+          <div class="hero__content container">
+            <div class="hero__text">
+              <span class="hero__tag">Nuevo · Impresión del Mes</span>
+              <h1 class="hero__title">Sándalo Almizclado<br /><em>&amp; Vainilla Leñosa</em></h1>
+              <p class="hero__subtitle">Inspirado en los favoritos de diseñador. Cálido. Adictivo. Listo para primavera.</p>
+              <div class="hero__cta-group">
+                <a href="#" class="btn btn--primary">Comprar Ahora</a>
+                <a href="#" class="btn btn--ghost">Ver Colección</a>
+              </div>
+            </div>
+            <div class="hero__image-wrap">
+              <div class="hero__product-card">
+                <div class="hero__bottle hero__bottle--tall"></div>
+                <span class="hero__product-label">Woody Vanilla</span>
+              </div>
+              <div class="hero__product-card hero__product-card--offset">
+                <div class="hero__bottle hero__bottle--medium"></div>
+                <span class="hero__product-label">Musky Sandalwood</span>
+              </div>
+            </div>
+          </div>
+          <div class="hero__badge">
+            <span>IMPRESIÓN</span>
+            <strong>DEL MES</strong>
+          </div>
+        </article>
+
+        <!-- Slide 2 -->
+        <article class="hero__slide" data-index="1">
+          <div class="hero__bg hero__bg--2"></div>
+          <div class="hero__content container">
+            <div class="hero__text">
+              <span class="hero__tag">Colección · Verano 2026</span>
+              <h1 class="hero__title">Notas Cítricas<br /><em>&amp; Flor de Azahar</em></h1>
+              <p class="hero__subtitle">Una explosión de frescura mediterránea. Ligero. Etéreo. Irresistible.</p>
+              <div class="hero__cta-group">
+                <a href="#" class="btn btn--primary">Descubrir</a>
+                <a href="#" class="btn btn--ghost">Ver Todo</a>
+              </div>
+            </div>
+            <div class="hero__image-wrap">
+              <div class="hero__product-card">
+                <div class="hero__bottle hero__bottle--slim"></div>
+                <span class="hero__product-label">Citrus Bloom</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <!-- Slider controls -->
+      <div class="hero__controls">
+        <button class="hero__dot hero__dot--active" data-slide="0" aria-label="Slide 1"></button>
+        <button class="hero__dot" data-slide="1" aria-label="Slide 2"></button>
+      </div>
+      <button class="hero__nav hero__nav--prev" id="hero-prev" aria-label="Anterior">&#8592;</button>
+      <button class="hero__nav hero__nav--next" id="hero-next" aria-label="Siguiente">&#8594;</button>
+    </section>
+
+    <!-- ========== CATEGORÍAS PRINCIPALES ========== -->
+    <section class="categories container section">
+      <div class="categories__grid">
+
+        <article class="category-card category-card--dark" data-href="#">
+          <div class="category-card__bg category-card__bg--impressions"></div>
+          <div class="category-card__body">
+            <h2 class="category-card__title">IMPRESSIONS</h2>
+            <p class="category-card__sub">Perfumes inspirados en diseñador.</p>
+            <a href="#" class="category-card__cta">Explorar <span>&#8594;</span></a>
+          </div>
+          <div class="category-card__bottle">
+            <div class="bottle bottle--aromatic"></div>
+            <span class="bottle__label">Aromatic Star Anise</span>
+          </div>
+        </article>
+
+        <article class="category-card category-card--light" data-href="#">
+          <div class="category-card__bg category-card__bg--originals"></div>
+          <div class="category-card__body">
+            <h2 class="category-card__title">ORIGINALS</h2>
+            <p class="category-card__sub">Perfumes exclusivos AURA.</p>
+            <a href="#" class="category-card__cta">Explorar <span>&#8594;</span></a>
+          </div>
+          <div class="category-card__bottle">
+            <div class="bottle bottle--golden"></div>
+            <span class="bottle__label">Golden Rum &amp; Amber</span>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ========== PRODUCTOS DESTACADOS ========== -->
+    <section class="products section" id="productos">
+      <div class="container">
+        <header class="section-header">
+          <h2 class="section-title">Más Vendidos</h2>
+          <div class="section-header__filters" id="filters">
+            <button class="filter-btn filter-btn--active" data-filter="all">Todos</button>
+            <button class="filter-btn" data-filter="women">Para Ella</button>
+            <button class="filter-btn" data-filter="men">Para Él</button>
+            <button class="filter-btn" data-filter="unisex">Unisex</button>
+          </div>
+          <a href="#" class="section-link">Ver todos &#8594;</a>
+        </header>
+
+        <div class="products__grid" id="products-grid">
+
+          <!-- Producto 1 -->
+          <article class="product-card" data-category="women" data-id="1">
+            <div class="product-card__media">
+              <div class="product-card__img product-card__img--rose"></div>
+              <div class="product-card__actions">
+                <button class="product-card__wishlist" aria-label="Guardar en favoritos">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+                </button>
+                <button class="product-card__quick-add" data-id="1" aria-label="Añadir al carrito">+ Añadir</button>
+              </div>
+              <span class="product-card__badge product-card__badge--new">Nuevo</span>
+            </div>
+            <div class="product-card__info">
+              <span class="product-card__brand">Para Ella</span>
+              <h3 class="product-card__name">Rose Oud Elixir</h3>
+              <p class="product-card__notes">Rosa · Oud · Pachulí</p>
+              <div class="product-card__footer">
+                <span class="product-card__price">$38.00</span>
+                <div class="product-card__rating">
+                  <span class="stars">★★★★★</span>
+                  <span class="rating-count">(142)</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Producto 2 -->
+          <article class="product-card" data-category="men" data-id="2">
+            <div class="product-card__media">
+              <div class="product-card__img product-card__img--dark"></div>
+              <div class="product-card__actions">
+                <button class="product-card__wishlist" aria-label="Guardar en favoritos">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+                </button>
+                <button class="product-card__quick-add" data-id="2" aria-label="Añadir al carrito">+ Añadir</button>
+              </div>
+              <span class="product-card__badge product-card__badge--best">Top Ventas</span>
+            </div>
+            <div class="product-card__info">
+              <span class="product-card__brand">Para Él</span>
+              <h3 class="product-card__name">Black Cedar Noir</h3>
+              <p class="product-card__notes">Cedro · Cuero · Vetiver</p>
+              <div class="product-card__footer">
+                <span class="product-card__price">$42.00</span>
+                <div class="product-card__rating">
+                  <span class="stars">★★★★★</span>
+                  <span class="rating-count">(98)</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Producto 3 -->
+          <article class="product-card" data-category="unisex" data-id="3">
+            <div class="product-card__media">
+              <div class="product-card__img product-card__img--amber"></div>
+              <div class="product-card__actions">
+                <button class="product-card__wishlist" aria-label="Guardar en favoritos">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+                </button>
+                <button class="product-card__quick-add" data-id="3" aria-label="Añadir al carrito">+ Añadir</button>
+              </div>
+            </div>
+            <div class="product-card__info">
+              <span class="product-card__brand">Unisex</span>
+              <h3 class="product-card__name">Golden Amber Dusk</h3>
+              <p class="product-card__notes">Ámbar · Vainilla · Sándalo</p>
+              <div class="product-card__footer">
+                <span class="product-card__price">$36.00</span>
+                <div class="product-card__rating">
+                  <span class="stars">★★★★☆</span>
+                  <span class="rating-count">(207)</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Producto 4 -->
+          <article class="product-card" data-category="women" data-id="4">
+            <div class="product-card__media">
+              <div class="product-card__img product-card__img--floral"></div>
+              <div class="product-card__actions">
+                <button class="product-card__wishlist" aria-label="Guardar en favoritos">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+                </button>
+                <button class="product-card__quick-add" data-id="4" aria-label="Añadir al carrito">+ Añadir</button>
+              </div>
+              <span class="product-card__badge product-card__badge--sale">−20%</span>
+            </div>
+            <div class="product-card__info">
+              <span class="product-card__brand">Para Ella</span>
+              <h3 class="product-card__name">Jasmine Soleil</h3>
+              <p class="product-card__notes">Jazmín · Bergamota · Almizcle</p>
+              <div class="product-card__footer">
+                <div class="product-card__price-wrap">
+                  <span class="product-card__price">$30.00</span>
+                  <span class="product-card__price-old">$38.00</span>
+                </div>
+                <div class="product-card__rating">
+                  <span class="stars">★★★★★</span>
+                  <span class="rating-count">(311)</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Producto 5 -->
+          <article class="product-card" data-category="men" data-id="5">
+            <div class="product-card__media">
+              <div class="product-card__img product-card__img--green"></div>
+              <div class="product-card__actions">
+                <button class="product-card__wishlist" aria-label="Guardar en favoritos">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+                </button>
+                <button class="product-card__quick-add" data-id="5" aria-label="Añadir al carrito">+ Añadir</button>
+              </div>
+            </div>
+            <div class="product-card__info">
+              <span class="product-card__brand">Para Él</span>
+              <h3 class="product-card__name">Fougère Sauvage</h3>
+              <p class="product-card__notes">Lavanda · Musgo · Madera</p>
+              <div class="product-card__footer">
+                <span class="product-card__price">$40.00</span>
+                <div class="product-card__rating">
+                  <span class="stars">★★★★☆</span>
+                  <span class="rating-count">(85)</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Producto 6 -->
+          <article class="product-card" data-category="unisex" data-id="6">
+            <div class="product-card__media">
+              <div class="product-card__img product-card__img--smoke"></div>
+              <div class="product-card__actions">
+                <button class="product-card__wishlist" aria-label="Guardar en favoritos">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+                </button>
+                <button class="product-card__quick-add" data-id="6" aria-label="Añadir al carrito">+ Añadir</button>
+              </div>
+            </div>
+            <div class="product-card__info">
+              <span class="product-card__brand">Unisex</span>
+              <h3 class="product-card__name">Smoke &amp; Iris</h3>
+              <p class="product-card__notes">Iris · Incienso · Tabaco</p>
+              <div class="product-card__footer">
+                <span class="product-card__price">$44.00</span>
+                <div class="product-card__rating">
+                  <span class="stars">★★★★★</span>
+                  <span class="rating-count">(59)</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== BANNER SECUNDARIO / AI SCENT FINDER ========== -->
+    <section class="banner-ai section">
+      <div class="container banner-ai__inner">
+        <div class="banner-ai__text">
+          <span class="banner-ai__tag">✦ Inteligencia Artificial</span>
+          <h2 class="banner-ai__title">Encuentra tu perfume<br /><em>perfecto</em> con IA</h2>
+          <p class="banner-ai__desc">Responde 3 preguntas y nuestro motor de IA te recomendará el aroma que te define.</p>
+          <a href="#" class="btn btn--primary">Probar el Buscador</a>
+        </div>
+        <div class="banner-ai__visual">
+          <div class="banner-ai__orb banner-ai__orb--1"></div>
+          <div class="banner-ai__orb banner-ai__orb--2"></div>
+          <div class="banner-ai__orb banner-ai__orb--3"></div>
+          <div class="banner-ai__bottles">
+            <div class="bottle bottle--ai-1"></div>
+            <div class="bottle bottle--ai-2"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== TESTIMONIOS ========== -->
+    <section class="testimonials section" id="testimonios">
+      <div class="container">
+        <h2 class="section-title section-title--center">Lo que dicen nuestros clientes</h2>
+        <div class="testimonials__grid">
+
+          <blockquote class="testimonial-card">
+            <div class="testimonial-card__stars">★★★★★</div>
+            <p class="testimonial-card__text">"Increíble calidad al precio. El Rose Oud Elixir dura todo el día y recibo cumplidos constantemente."</p>
+            <footer class="testimonial-card__author">
+              <div class="testimonial-card__avatar testimonial-card__avatar--1"></div>
+              <div>
+                <strong>Valentina R.</strong>
+                <span>Guayaquil, Ecuador</span>
+              </div>
+            </footer>
+          </blockquote>
+
+          <blockquote class="testimonial-card testimonial-card--featured">
+            <div class="testimonial-card__stars">★★★★★</div>
+            <p class="testimonial-card__text">"El Black Cedar Noir es exactamente igual al original de diseñador, pero a un cuarto del precio. Me quedé sin palabras."</p>
+            <footer class="testimonial-card__author">
+              <div class="testimonial-card__avatar testimonial-card__avatar--2"></div>
+              <div>
+                <strong>Sebastián M.</strong>
+                <span>Quito, Ecuador</span>
+              </div>
+            </footer>
+          </blockquote>
+
+          <blockquote class="testimonial-card">
+            <div class="testimonial-card__stars">★★★★★</div>
+            <p class="testimonial-card__text">"El buscador de IA me recomendó Golden Amber Dusk y fue amor a primer olfato. Totalmente acertado."</p>
+            <footer class="testimonial-card__author">
+              <div class="testimonial-card__avatar testimonial-card__avatar--3"></div>
+              <div>
+                <strong>Camila T.</strong>
+                <span>Cuenca, Ecuador</span>
+              </div>
+            </footer>
+          </blockquote>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== NEWSLETTER ========== -->
+    <section class="newsletter">
+      <div class="container newsletter__inner">
+        <div class="newsletter__text">
+          <h2 class="newsletter__title">Únete a la familia AURA</h2>
+          <p class="newsletter__sub">Recibe lanzamientos exclusivos, guías olfativas y un <strong>15% de descuento</strong> en tu primer pedido.</p>
+        </div>
+        <form class="newsletter__form" id="newsletter-form" novalidate>
+          <div class="newsletter__input-wrap">
+            <input type="email" class="newsletter__input" placeholder="tu@email.com" id="newsletter-email" required />
+            <button type="submit" class="btn btn--primary newsletter__btn">Suscribirse</button>
+          </div>
+          <p class="newsletter__legal">Sin spam. Baja cuando quieras.</p>
+          <p class="newsletter__msg" id="newsletter-msg" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container footer__grid">
+
+      <div class="footer__brand">
+        <a href="#" class="footer__logo">AURA</a>
+        <p class="footer__tagline">Fragancias de lujo,<br />accesibles para todos.</p>
+        <div class="footer__social">
+          <a href="#" class="footer__social-link" aria-label="Instagram">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          </a>
+          <a href="#" class="footer__social-link" aria-label="TikTok">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"/></svg>
+          </a>
+          <a href="#" class="footer__social-link" aria-label="Facebook">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <nav class="footer__nav">
+        <h4 class="footer__nav-title">Tienda</h4>
+        <ul>
+          <li><a href="#">Para Ella</a></li>
+          <li><a href="#">Para Él</a></li>
+          <li><a href="#">Unisex</a></li>
+          <li><a href="#">Sets &amp; Regalos</a></li>
+          <li><a href="#">Nuevos Lanzamientos</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer__nav">
+        <h4 class="footer__nav-title">Ayuda</h4>
+        <ul>
+          <li><a href="#">Rastrear mi pedido</a></li>
+          <li><a href="#">Devoluciones</a></li>
+          <li><a href="#">Preguntas frecuentes</a></li>
+          <li><a href="#">Contacto</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer__nav">
+        <h4 class="footer__nav-title">Empresa</h4>
+        <ul>
+          <li><a href="#">Nuestra historia</a></li>
+          <li><a href="#">Sustentabilidad</a></li>
+          <li><a href="#">Blog</a></li>
+          <li><a href="#">Programa de afiliados</a></li>
+        </ul>
+      </nav>
+
+    </div>
+
+    <div class="footer__bottom container">
+      <p>&copy; 2026 AURA Perfumes. Todos los derechos reservados.</p>
+      <div class="footer__legal">
+        <a href="#">Privacidad</a>
+        <a href="#">Términos</a>
+        <a href="#">Cookies</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========== CART DRAWER ========== -->
+  <aside class="cart-drawer" id="cart-drawer" aria-hidden="true">
+    <div class="cart-drawer__overlay" id="cart-overlay"></div>
+    <div class="cart-drawer__panel">
+      <header class="cart-drawer__header">
+        <h2 class="cart-drawer__title">Mi Carrito</h2>
+        <button class="cart-drawer__close" id="cart-close" aria-label="Cerrar carrito">&#10005;</button>
+      </header>
+      <div class="cart-drawer__body" id="cart-body">
+        <p class="cart-drawer__empty">Tu carrito está vacío.</p>
+      </div>
+      <footer class="cart-drawer__footer" id="cart-footer" hidden>
+        <div class="cart-drawer__total">
+          <span>Total</span>
+          <strong id="cart-total">$0.00</strong>
+        </div>
+        <a href="#" class="btn btn--primary btn--full">Ir al Checkout</a>
+        <a href="#" class="btn btn--ghost btn--full">Seguir comprando</a>
+      </footer>
+    </div>
+  </aside>
+
+  <!-- ========== TOAST NOTIFICATION ========== -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="main.js"></script>
+</body>
+</html>
